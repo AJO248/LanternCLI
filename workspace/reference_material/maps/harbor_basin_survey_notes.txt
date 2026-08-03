@@ -1,0 +1,44 @@
+Reference Material: Harbor Basin Survey Notes
+
+Nested under reference_material/maps/, this file accompanies (but does not
+replace) the tide and geography reference PDF, and summarizes an older
+geographic survey of the harbor basin used to cross-check the newer data.
+
+Survey background
+
+This survey was conducted by a county engineering contractor in 1996 as
+part of a broader assessment of harbor infrastructure ahead of a proposed
+(and ultimately shelved) marina expansion. Although the marina project
+never proceeded, the underlying geographic survey data has remained useful
+as a baseline for later erosion comparisons, since it predates the more
+severe retreat documented in the last decade.
+
+Basin geometry
+
+The survey describes the harbor basin as a shallow, asymmetric tidal basin
+roughly 1.8 kilometers across at its widest point, with the northern spit
+extending approximately 600 meters from the mainland at the time of survey.
+Given that the coastal chapter research notes describe roughly a
+half-meter-per-year average retreat since, and closer to a full meter per
+year nearer the cannery pilings, a rough extrapolation suggests the spit
+may have lost a meaningful fraction of its 1996 extent by today, though
+this survey alone is not sufficient to state a precise current figure.
+
+Sediment composition
+
+The 1996 survey notes that the northern spit consists primarily of
+unconsolidated sand and fine gravel, in contrast to the bedrock-dominated
+southern shore, which is consistent with the asymmetric erosion pattern
+described in the tide and geography reference. The survey authors
+speculated even then that any structure altering longshore sediment
+transport near the spit could accelerate erosion there, which reads, in
+hindsight, as an early and somewhat prescient warning about the
+breakwater's later effects.
+
+Caveat
+
+This is an older secondary source, not a primary current survey, and its
+main value is as a historical baseline for comparison rather than as a
+source of current figures. As with the other reference material, any use
+of specific figures from this document in published material should cite
+it by name and, where possible, be checked against more recent data.
